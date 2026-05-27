@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F7FA"
+    tools:context=".HomeActivity"
+    android:fitsSystemWindows="true"
+    >
+
+    <!-- Top Bar -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#1976D2"
+        android:paddingTop="18dp"
+        android:paddingBottom="10dp"
+        android:elevation="4dp">
+
+        <!-- App Title -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Student Record System"
+            android:textColor="@android:color/white"
+            android:textStyle="bold"
+            android:textSize="24sp"
+            android:layout_marginStart="18dp"
+            android:layout_marginBottom="14dp" />
+
+        <!-- Tabs -->
+
+        <com.google.android.material.tabs.TabLayout
+            android:id="@+id/tabLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#1976D2"
+
+            app:tabTextColor="#BBDEFB"
+            app:tabSelectedTextColor="@android:color/white"
+
+            app:tabIndicatorColor="@android:color/white"
+            app:tabIndicatorHeight="3dp"
+
+            app:tabRippleColor="#33FFFFFF"
+
+            app:tabGravity="fill"
+            app:tabMode="fixed"/>
+
+    </LinearLayout>
+
+    <!-- Fragment Container -->
+
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/viewPager"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Harsh Chaudhary"
+        android:textAlignment="center"
+        android:textColor="#757575"
+        android:textStyle="italic"
+        android:textSize="13sp"
+        android:padding="10dp"
+        android:background="#F5F7FA"/>
+</LinearLayout>

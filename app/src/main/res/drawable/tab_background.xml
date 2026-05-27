@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:insetTop="6dp"
+    android:insetBottom="6dp"
+    android:insetLeft="4dp"
+    android:insetRight="4dp">
+
+    <selector>
+
+        <!-- Selected -->
+
+        <item android:state_selected="true">
+
+            <shape android:shape="rectangle">
+
+                <solid android:color="#1976D2"/>
+
+                <corners android:radius="100dp"/>
+
+            </shape>
+
+        </item>
+
+        <!-- Normal -->
+
+        <item>
+
+            <shape android:shape="rectangle">
+
+                <solid android:color="#FFFFFF"/>
+
+                <corners android:radius="100dp"/>
+
+            </shape>
+
+        </item>
+
+    </selector>
+
+</inset>
